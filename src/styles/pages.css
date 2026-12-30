@@ -78,6 +78,7 @@
 .btn-upload:hover { background: var(--soft); }
 .video-group { margin-top: 30px; }
 .title + .video-group { margin-top: 37px; }
+.other-videos { margin-top: 56px; }
 .video-group h3 { margin: 0 0 13px 2px; font: 600 20px/24px var(--teachers); color: rgb(0 0 0 / 0.5); }
 .card-actions { display: flex; flex: none; gap: 8px; }
 .upload-page { padding: 230px 71px 75px 100px; }

@@ -2,12 +2,17 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState } 
 import { ADMIN, LESSONS, STUDENTS, TEACHERS, TODAY } from './data.js';
 
 const KEY = 'learn-academy-v1';
-const seed = () => ({ lessons: LESSONS, students: STUDENTS, teachers: TEACHERS, progress: {}, session: null });
+const seed = () => ({ lessons: LESSONS, students: STUDENTS, teachers: TEACHERS, progress: {}, session: null, topics: true });
+
+// Browsers that saved the lessons before every video had a topic get the missing ones once.
+const addTopics = (lessons) => lessons.map((l) => (l.summary ? l : { ...l, summary: LESSONS.find((x) => x.id === l.id)?.summary || '' }));
 
 function load() {
   try {
     const saved = JSON.parse(localStorage.getItem(KEY));
-    return saved ? { ...seed(), ...saved } : seed();
+    if (!saved) return seed();
+    const state = { ...seed(), ...saved };
+    return saved.topics ? state : { ...state, lessons: addTopics(state.lessons) };
   } catch {
     return seed();
   }
