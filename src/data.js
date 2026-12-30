@@ -16,26 +16,26 @@ const D10 = '10 Dec 2026';
 const row = (id, title, grade, subject, teacher, date, summary, media) =>
   ({ id, title, grade: `Grade ${grade}`, subject, teacher, date, summary, media });
 
-// The last text is the topic shown with each video. `media` names the picture and clip of a class that has its own Figma screen.
+// The last text is the topic shown with each video. `media` names its picture (src/assets) and clip (public/videos).
 export const LESSONS = [
   row('equivalent-fractions', 'Equivalent Fractions', 8, 'maths', 'Ms. Rao', D9, 'See why 1/2 and 2/4 are equal.', 'fractions'),
   row('how-plants-make-food', 'How Plants Make Food', 8, 'science', 'Mr. Sen', D9, 'Learn and observe the Process', 'plants'),
-  row('choosing-the-right-pronoun', 'Choosing the Right Pronoun', 8, 'english', 'Ms. Iyer', D9, 'Pick he, she, it or they to match the noun.'),
-  row('measuring-speed', 'Measuring Speed', 9, 'science', 'Mr. Sen', D9, 'Work out speed from distance and time.'),
+  row('choosing-the-right-pronoun', 'Choosing the Right Pronoun', 8, 'english', 'Ms. Iyer', D9, 'Pick he, she, it or they to match the noun.', 'pronoun'),
+  row('measuring-speed', 'Measuring Speed', 9, 'science', 'Mr. Sen', D9, 'Work out speed from distance and time.', 'speed'),
   row('multiplying-by-11', 'Multiplying by 11', 8, 'maths', 'Ms. Rao', D9, 'Find patterns in the 11 times table.', 'eleven'),
   row('solids-liquids-and-gases', 'Solids, Liquids and Gases', 8, 'science', 'Mr. Sen', D9, 'Where Matter located', 'solids'),
-  row('past-and-present-tense', 'Past and Present Tense', 8, 'english', 'Ms. Iyer', D9, 'Tell what happened before from what happens now.'),
-  row('solving-linear-equations', 'Solving Linear Equations', 9, 'maths', 'Ms. Rao', D10, 'Solve for an unknown.'),
-  row('newtons-laws-of-motion', 'Newton’s Laws of Motion', 9, 'science', 'Mr. Sen', D10, 'How forces start, stop and change movement.'),
-  row('writing-a-short-story', 'Writing a Short Story', 9, 'english', 'Ms. Iyer', D10, 'Plan a beginning, middle and end.'),
-  row('states-and-capitals-of-india', 'States and Capitals of India', 8, 'social', 'Mr. Das', D9, 'Match each state with its capital city.'),
-  row('how-computers-work', 'How Computers Work', 8, 'computer', 'Ms. Shah', D9, 'Follow data from input to output.'),
-  row('indias-constitution', 'India’s Constitution', 9, 'social', 'Mr. Das', D10, 'Learn the rights and duties of citizens.'),
-  row('typing-and-editing-text', 'Typing and Editing Text', 9, 'computer', 'Ms. Shah', D10, 'Type, correct and format a document.'),
+  row('past-and-present-tense', 'Past and Present Tense', 8, 'english', 'Ms. Iyer', D9, 'Tell what happened before from what happens now.', 'tense'),
+  row('solving-linear-equations', 'Solving Linear Equations', 9, 'maths', 'Ms. Rao', D10, 'Solve for an unknown.', 'linear'),
+  row('newtons-laws-of-motion', 'Newton’s Laws of Motion', 9, 'science', 'Mr. Sen', D10, 'How forces start, stop and change movement.', 'newton'),
+  row('writing-a-short-story', 'Writing a Short Story', 9, 'english', 'Ms. Iyer', D10, 'Plan a beginning, middle and end.', 'story'),
+  row('states-and-capitals-of-india', 'States and Capitals of India', 8, 'social', 'Mr. Das', D9, 'Match each state with its capital city.', 'states'),
+  row('how-computers-work', 'How Computers Work', 8, 'computer', 'Ms. Shah', D9, 'Follow data from input to output.', 'computers'),
+  row('indias-constitution', 'India’s Constitution', 9, 'social', 'Mr. Das', D10, 'Learn the rights and duties of citizens.', 'constitution'),
+  row('typing-and-editing-text', 'Typing and Editing Text', 9, 'computer', 'Ms. Shah', D10, 'Type, correct and format a document.', 'typing'),
   row('reading-decimals', 'Reading Decimals', 8, 'maths', 'Ms. Rao', D10, 'Read and write decimals.', 'decimals'),
-  row('working-with-variables', 'Working with Variables', 9, 'maths', 'Ms. Rao', D10, 'Write simple expressions.'),
-  row('indias-major-rivers', 'India’s Major Rivers', 8, 'social', 'Mr. Das', D10, 'Trace where the big rivers begin and end.'),
-  row('algorithms-in-everyday-life', 'Algorithms in Everyday Life', 8, 'computer', 'Ms. Shah', D10, 'Break daily tasks into clear steps.'),
+  row('working-with-variables', 'Working with Variables', 9, 'maths', 'Ms. Rao', D10, 'Write simple expressions.', 'variables'),
+  row('indias-major-rivers', 'India’s Major Rivers', 8, 'social', 'Mr. Das', D10, 'Trace where the big rivers begin and end.', 'rivers'),
+  row('algorithms-in-everyday-life', 'Algorithms in Everyday Life', 8, 'computer', 'Ms. Shah', D10, 'Break daily tasks into clear steps.', 'algorithms'),
   row('inside-a-cell', 'Inside a Cell', 8, 'science', 'Mr. Sen', D10, 'Where Matter located', 'cell'),
 ];
 export const TODAY = D9;

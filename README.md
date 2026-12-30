@@ -27,7 +27,7 @@ Click an empty username or password box and the sample account fills itself in.
 - `src/components/` header and menus, video player, tables, forms, pop-ups
 - `src/data.js` the sample lessons, students and teachers
 - `src/styles/` colours, type and spacing from Figma; `mobile.css` holds the phone and tablet rules
-- `public/videos/` placeholder class videos: replace these files with real lessons, keeping the names
+- `public/videos/` one video for each topic: replace these files with your own recordings, keeping the names
 
 ## Before real use
 

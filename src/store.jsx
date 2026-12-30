@@ -4,15 +4,18 @@ import { ADMIN, LESSONS, STUDENTS, TEACHERS, TODAY } from './data.js';
 const KEY = 'learn-academy-v1';
 const seed = () => ({ lessons: LESSONS, students: STUDENTS, teachers: TEACHERS, progress: {}, session: null, topics: true });
 
-// Browsers that saved the lessons before every video had a topic get the missing ones once.
-const addTopics = (lessons) => lessons.map((l) => (l.summary ? l : { ...l, summary: LESSONS.find((x) => x.id === l.id)?.summary || '' }));
+// Lessons saved in a browser by an earlier version get the topics and videos added since.
+const update = (lessons, addTopics) => lessons.map((l) => {
+  const now = !l.uploaded && LESSONS.find((x) => x.id === l.id);
+  return now ? { ...l, media: now.media, summary: l.summary || (addTopics ? now.summary : '') } : l;
+});
 
 function load() {
   try {
     const saved = JSON.parse(localStorage.getItem(KEY));
     if (!saved) return seed();
     const state = { ...seed(), ...saved };
-    return saved.topics ? state : { ...state, lessons: addTopics(state.lessons) };
+    return { ...state, lessons: update(state.lessons, !saved.topics) };
   } catch {
     return seed();
   }
