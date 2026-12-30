@@ -54,13 +54,14 @@
 .subject { display: flex; flex-direction: column; align-items: center; height: 211px; padding-top: 44px; border: 1px solid var(--line); border-radius: 13px; background: #fff; text-align: center; transition: box-shadow 0.15s; }
 .subject:hover { box-shadow: 0 2px 8px rgb(0 0 0 / 0.25); }
 .subject-icon { display: grid; place-items: center; width: 60px; height: 60px; margin-bottom: 15px; border-radius: 50%; color: #fff; }
-.subject-icon svg { width: 24px; height: 26px; }
+.subject-icon svg { width: 34px; height: 34px; }
 .subject strong { font-size: 18px; line-height: 22px; }
 .subject > span:last-child { margin-top: 3px; font-size: 15px; line-height: 18px; }
 .topics-page { padding: 221px 40px 115px 72px; }
 .topics-page .back { padding-left: 5px; }
 .topic-title { display: flex; align-items: center; gap: 17px; margin: 28px 0 35px 3px; font: 600 30px/36px var(--teachers); }
-.topic-title .icon svg { width: 29px; height: 28px; }
+.topic-title .icon { color: var(--ink); --cut: #f5f8ff; }
+.topic-title .icon svg { width: 34px; height: 34px; }
 .topics-page .card { padding-right: 35px; }
 
 /* Class */

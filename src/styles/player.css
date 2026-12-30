@@ -4,6 +4,7 @@
 .player button { color: inherit; }
 .player.quiet { cursor: none; }
 .cover { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; padding: 8% 8% 34%; background: linear-gradient(var(--navy), var(--deep)); text-align: center; pointer-events: none; }
+.cover { --cut: #0c389c; }
 .cover svg { width: 64px; height: 64px; }
 .cover strong { font: 600 clamp(20px, 4cqw, 44px)/1.2 var(--teachers); }
 .player-note { position: absolute; inset: 0; display: grid; place-items: center; padding: 24px; background: var(--navy); font-size: 20px; text-align: center; }

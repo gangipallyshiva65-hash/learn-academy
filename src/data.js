@@ -2,11 +2,11 @@
 export const DEMO_PASSWORD = 'learn123';
 
 export const SUBJECTS = [
-  { id: 'maths', name: 'Maths', heading: 'Maths', select: 'Maths', tag: 'Maths', icon: 'maths', circle: '#cee2fd' },
-  { id: 'science', name: 'Science', heading: 'Science', select: 'Science', tag: 'Science', icon: 'micro', circle: '#d2ffca' },
-  { id: 'english', name: 'English', heading: 'English', select: 'English', tag: 'English', icon: 'book', circle: '#fcc5b0' },
-  { id: 'social', name: 'Social studies', heading: 'Social', select: 'Social', tag: 'Social', icon: 'globe', circle: '#fcc6fc' },
-  { id: 'computer', name: 'Computer', heading: 'Computer', select: 'Computer', tag: 'Computer', icon: 'pc', circle: '#ffb6b6' },
+  { id: 'maths', name: 'Maths', heading: 'Maths', select: 'Maths', tag: 'Maths', icon: 'maths', circle: '#cee2fd', ink: '#1d4fb8' },
+  { id: 'science', name: 'Science', heading: 'Science', select: 'Science', tag: 'Science', icon: 'science', circle: '#d2ffca', ink: '#1c7a3a' },
+  { id: 'english', name: 'English', heading: 'English', select: 'English', tag: 'English', icon: 'english', circle: '#fcc5b0', ink: '#b3431c' },
+  { id: 'social', name: 'Social studies', heading: 'Social', select: 'Social', tag: 'Social', icon: 'social', circle: '#fcc6fc', ink: '#8f2a93' },
+  { id: 'computer', name: 'Computer', heading: 'Computer', select: 'Computer', tag: 'Computer', icon: 'computer', circle: '#ffb6b6', ink: '#ae2236' },
 ];
 export const subjectById = (id) => SUBJECTS.find((s) => s.id === id) || SUBJECTS[0];
 export const GRADES = Array.from({ length: 10 }, (_, i) => `Grade ${i + 1}`);
